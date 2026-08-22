@@ -1,0 +1,2863 @@
+/* =====================================================
+   XL REXI — ESTILO FUTURISTA
+   NEGRO / BLANCO / BRILLO
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    background: #000;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    background: #000;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   CONTENEDOR PRINCIPAL
+===================================================== */
+
+.pagina {
+    position: relative;
+
+    width: 100%;
+    max-width: 600px;
+    min-height: 100vh;
+
+    margin: 0 auto;
+    padding: 24px 18px 30px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 12%,
+            rgba(255,255,255,0.08) 0%,
+            rgba(255,255,255,0.025) 22%,
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 50% 55%,
+            rgba(255,255,255,0.025),
+            transparent 50%
+        ),
+        #020202;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   MARCO EXTERIOR
+===================================================== */
+
+.pagina::before {
+    content: "";
+
+    position: absolute;
+
+    top: 14px;
+    left: 8px;
+    right: 8px;
+    bottom: 14px;
+
+    border: 1px solid rgba(255,255,255,0.32);
+
+    border-radius: 26px;
+
+    pointer-events: none;
+
+    z-index: 20;
+}
+
+
+.pagina::after {
+    content: "";
+
+    position: absolute;
+
+    top: 24px;
+    left: 18px;
+    right: 18px;
+    bottom: 24px;
+
+    border: 1px solid rgba(255,255,255,0.07);
+
+    border-radius: 20px;
+
+    pointer-events: none;
+
+    z-index: 20;
+}
+
+
+/* =====================================================
+   INICIO — HERO
+===================================================== */
+
+.hero {
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    padding-top: 4px;
+}
+
+
+.hero::before,
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    width: 95px;
+    height: 95px;
+
+    border-top: 1px solid rgba(255,255,255,0.35);
+
+    pointer-events: none;
+}
+
+.hero::before {
+    left: -20px;
+
+    transform: skewX(-42deg);
+}
+
+.hero::after {
+    right: -20px;
+
+    transform: skewX(42deg);
+}
+
+
+/* =====================================================
+   IMAGEN DEL PERSONAJE
+===================================================== */
+
+.hero-imagen {
+    position: relative;
+
+    width: 100%;
+    height: 295px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+
+.hero-imagen::before {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    left: 50%;
+    top: 22px;
+
+    transform: translateX(-50%);
+
+    border: 2px solid rgba(255,255,255,0.75);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 12px rgba(255,255,255,0.12),
+        0 0 35px rgba(255,255,255,0.04);
+
+    z-index: 0;
+}
+
+
+.hero-imagen::after {
+    content: "";
+
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    left: 50%;
+    top: 7px;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    border-top: 1px solid rgba(255,255,255,0.15);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    z-index: 0;
+}
+
+
+.hero-imagen img {
+    position: relative;
+
+    z-index: 3;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    display: block;
+}
+
+
+/* =====================================================
+   MARCA
+===================================================== */
+
+.marca {
+    position: relative;
+
+    z-index: 5;
+
+    margin-top: -8px;
+}
+
+
+.marca h1 {
+    font-family: Impact, "Arial Black", sans-serif;
+
+    font-size: clamp(45px, 12vw, 70px);
+
+    font-style: italic;
+
+    font-weight: 900;
+
+    line-height: 0.95;
+
+    letter-spacing: 3px;
+
+    color: #fff;
+
+    text-shadow:
+        2px 2px 0 #555,
+        4px 4px 0 #111,
+        0 0 12px rgba(255,255,255,0.12);
+}
+
+
+.marca p {
+    margin-top: 12px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    color: #fff;
+}
+
+
+.marca p span {
+    color: #aaa;
+
+    margin: 0 4px;
+}
+
+
+/* =====================================================
+   SEPARADORES
+===================================================== */
+
+.separador {
+    position: relative;
+
+    z-index: 3;
+
+    width: 100%;
+
+    height: 28px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 13px;
+
+    margin: 25px 0 16px;
+}
+
+
+.separador span {
+    height: 1px;
+
+    flex: 1;
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            rgba(255,255,255,0.75)
+        );
+}
+
+
+.separador span:last-child {
+    background:
+        linear-gradient(
+            to left,
+            transparent,
+            rgba(255,255,255,0.75)
+        );
+}
+
+
+/* =====================================================
+   DOBLE FLECHA
+===================================================== */
+
+.doble-flecha {
+    position: relative;
+
+    width: 32px;
+    height: 25px;
+}
+
+
+.doble-flecha i {
+    position: absolute;
+
+    left: 50%;
+
+    width: 15px;
+    height: 15px;
+
+    border-right: 3px solid #fff;
+    border-bottom: 3px solid #fff;
+
+    transform:
+        translateX(-50%)
+        rotate(45deg);
+
+    filter:
+        drop-shadow(
+            0 0 4px rgba(255,255,255,0.25)
+        );
+}
+
+
+.doble-flecha i:first-child {
+    top: 0;
+}
+
+
+.doble-flecha i:last-child {
+    top: 7px;
+}
+
+
+/* =====================================================
+   TÍTULO DE CATEGORÍAS
+===================================================== */
+
+.titulo-categorias {
+    position: relative;
+
+    z-index: 3;
+
+    text-align: center;
+
+    margin-bottom: 18px;
+}
+
+
+.titulo-categorias h2 {
+    font-size: 16px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+
+    color: #fff;
+
+    text-shadow:
+        0 0 7px rgba(255,255,255,0.08);
+}
+
+
+.flecha-abajo {
+    margin-top: 4px;
+
+    font-size: 23px;
+
+    line-height: 16px;
+
+    color: #fff;
+}
+
+
+/* =====================================================
+   CATEGORÍAS
+===================================================== */
+
+.categorias {
+    position: relative;
+
+    z-index: 4;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 13px;
+
+    width: 100%;
+}
+
+
+.categoria {
+    position: relative;
+
+    width: 100%;
+    min-height: 104px;
+
+    display: flex;
+
+    align-items: center;
+
+    text-decoration: none;
+
+    color: #fff;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(255,255,255,0.075),
+            rgba(255,255,255,0.015) 45%,
+            rgba(255,255,255,0.075)
+        );
+
+    border: 1px solid rgba(255,255,255,0.82);
+
+    clip-path: polygon(
+        16px 0,
+        calc(100% - 16px) 0,
+        100% 16px,
+        100% calc(100% - 16px),
+        calc(100% - 16px) 100%,
+        16px 100%,
+        0 calc(100% - 16px),
+        0 16px
+    );
+
+    transition:
+        transform 0.15s ease,
+        background 0.15s ease;
+
+    box-shadow:
+        0 0 7px rgba(255,255,255,0.04);
+}
+
+
+.categoria::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 5px;
+
+    border: 1px solid rgba(255,255,255,0.14);
+
+    clip-path: polygon(
+        10px 0,
+        calc(100% - 10px) 0,
+        100% 10px,
+        100% calc(100% - 10px),
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 calc(100% - 10px),
+        0 10px
+    );
+
+    pointer-events: none;
+}
+
+
+.categoria::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 18px;
+    right: 18px;
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            rgba(255,255,255,0.9),
+            transparent
+        );
+
+    box-shadow:
+        0 0 8px rgba(255,255,255,0.28);
+
+    pointer-events: none;
+}
+
+
+.categoria:active {
+    transform: scale(0.975);
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(255,255,255,0.16),
+            rgba(255,255,255,0.04),
+            rgba(255,255,255,0.14)
+        );
+}
+
+
+/* =====================================================
+   ICONOS
+===================================================== */
+
+.icono {
+    position: relative;
+
+    width: 118px;
+    min-width: 118px;
+
+    height: 86px;
+
+    margin-left: 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.015)
+        );
+
+    border: 1px solid rgba(255,255,255,0.72);
+
+    clip-path: polygon(
+        13px 0,
+        calc(100% - 13px) 0,
+        100% 13px,
+        100% calc(100% - 13px),
+        calc(100% - 13px) 100%,
+        13px 100%,
+        0 calc(100% - 13px),
+        0 13px
+    );
+
+    box-shadow:
+        inset 0 0 15px rgba(255,255,255,0.025);
+}
+
+
+.icono::before {
+    content: "";
+
+    position: absolute;
+
+    width: 35px;
+    height: 1px;
+
+    top: 0;
+    left: 14px;
+
+    background: #fff;
+
+    opacity: 0.75;
+}
+
+
+.icono svg {
+    width: 53px;
+    height: 53px;
+
+    display: block;
+
+    filter:
+        drop-shadow(
+            0 0 5px rgba(255,255,255,0.25)
+        );
+}
+
+
+/* =====================================================
+   TEXTO DE CATEGORÍA
+===================================================== */
+
+.texto-categoria {
+    flex: 1;
+
+    min-width: 0;
+
+    padding-left: 17px;
+    padding-right: 5px;
+}
+
+
+.texto-categoria h3 {
+    font-family: Impact, "Arial Black", sans-serif;
+
+    font-size: clamp(21px, 6vw, 30px);
+
+    font-style: italic;
+
+    font-weight: 900;
+
+    line-height: 1;
+
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+
+    color: #fff;
+
+    text-shadow:
+        2px 2px 0 #111,
+        0 0 7px rgba(255,255,255,0.06);
+}
+
+
+.texto-categoria p {
+    margin-top: 7px;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    line-height: 1.15;
+
+    color: #ddd;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   FLECHA DERECHA
+===================================================== */
+
+.flecha {
+    width: 43px;
+    min-width: 43px;
+
+    margin-right: 9px;
+
+    text-align: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 55px;
+
+    font-weight: 200;
+
+    line-height: 1;
+
+    color: #fff;
+
+    text-shadow:
+        0 0 8px rgba(255,255,255,0.25);
+}
+
+
+/* =====================================================
+   PIE
+===================================================== */
+
+.separador.final {
+    margin-top: 27px;
+    margin-bottom: 16px;
+}
+
+
+footer {
+    position: relative;
+
+    z-index: 3;
+
+    text-align: center;
+
+    padding-bottom: 4px;
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    letter-spacing: 5px;
+
+    color: #555;
+}
+
+
+/* =====================================================
+   PÁGINAS DE CATEGORÍA
+===================================================== */
+
+.pagina-categoria {
+    padding-top: 25px;
+}
+
+
+.cabecera-categoria {
+    position: relative;
+
+    z-index: 5;
+
+    text-align: center;
+
+    padding: 10px 45px 0;
+}
+
+
+.boton-regresar {
+    position: absolute;
+
+    left: 20px;
+    top: 4px;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-size: 43px;
+    font-weight: 200;
+
+    border: 1px solid rgba(255,255,255,0.55);
+
+    clip-path: polygon(
+        8px 0,
+        100% 0,
+        100% calc(100% - 8px),
+        calc(100% - 8px) 100%,
+        0 100%,
+        0 8px
+    );
+}
+
+
+.boton-regresar:active {
+    transform: scale(0.9);
+}
+
+
+.icono-titulo {
+    width: 42px;
+    height: 42px;
+
+    margin: 0 auto 7px;
+
+    color: #fff;
+}
+
+
+.icono-titulo svg {
+    width: 100%;
+    height: 100%;
+}
+
+
+.cabecera-categoria h1 {
+    font-family: Impact, "Arial Black", sans-serif;
+
+    font-size: 30px;
+
+    font-style: italic;
+
+    letter-spacing: 2px;
+
+    color: #fff;
+}
+
+
+.cabecera-categoria p {
+    margin-top: 8px;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    color: #aaa;
+}
+
+
+/* =====================================================
+   LÍNEA DE CATEGORÍA
+===================================================== */
+
+.linea-categoria {
+    position: relative;
+
+    z-index: 4;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 22px 0 18px;
+}
+
+
+.linea-categoria span {
+    height: 1px;
+
+    flex: 1;
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            rgba(255,255,255,0.55)
+        );
+}
+
+
+.linea-categoria span:last-child {
+    background:
+        linear-gradient(
+            to left,
+            transparent,
+            rgba(255,255,255,0.55)
+        );
+}
+
+
+.linea-categoria b {
+    font-size: 8px;
+
+    color: #fff;
+}
+
+
+/* =====================================================
+   CUENTAS
+===================================================== */
+
+.galeria-cuentas {
+    position: relative;
+
+    z-index: 4;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 13px;
+}
+
+
+.tarjeta-cuenta {
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.015)
+        );
+
+    border: 1px solid rgba(255,255,255,0.65);
+
+    clip-path: polygon(
+        10px 0,
+        calc(100% - 10px) 0,
+        100% 10px,
+        100% calc(100% - 10px),
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 calc(100% - 10px),
+        0 10px
+    );
+}
+
+
+.tarjeta-cuenta::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 5px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    pointer-events: none;
+
+    z-index: 3;
+}
+
+
+.imagen-cuenta {
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+
+    background: #050505;
+}
+
+
+.imagen-cuenta img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: contain;
+
+    transition: transform 0.25s ease;
+}
+
+
+.tarjeta-cuenta:active .imagen-cuenta img {
+    transform: scale(1.04);
+}
+
+
+.info-cuenta {
+    text-align: center;
+
+    padding: 11px 5px 7px;
+}
+
+
+.info-cuenta h2 {
+    font-family: Impact, "Arial Black", sans-serif;
+
+    font-size: 17px;
+
+    font-style: italic;
+
+    letter-spacing: 1px;
+
+    color: #fff;
+}
+
+
+.info-cuenta p {
+    margin-top: 4px;
+
+    font-size: 7px;
+
+    letter-spacing: 1px;
+
+    color: #aaa;
+}
+
+
+.info-cuenta strong {
+    display: block;
+
+    margin-top: 6px;
+
+    font-size: 18px;
+
+    color: #fff;
+}
+
+
+/* =====================================================
+   BOTONES COMPRAR
+===================================================== */
+
+.boton-comprar {
+    display: block;
+
+    margin: 5px 10px 13px;
+
+    padding: 9px 4px;
+
+    text-align: center;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    border: 1px solid rgba(255,255,255,0.7);
+
+    background: rgba(255,255,255,0.04);
+
+    clip-path: polygon(
+        7px 0,
+        calc(100% - 7px) 0,
+        100% 7px,
+        100% calc(100% - 7px),
+        calc(100% - 7px) 100%,
+        7px 100%,
+        0 calc(100% - 7px),
+        0 7px
+    );
+}
+
+
+.boton-comprar:active {
+    background: rgba(255,255,255,0.15);
+
+    transform: scale(0.97);
+}
+
+
+/* =====================================================
+   MENSAJE INFERIOR
+===================================================== */
+
+.mensaje-cuentas {
+    position: relative;
+
+    z-index: 10;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 24px 5px 10px;
+
+    text-align: center;
+}
+
+
+.mensaje-cuentas span {
+    font-size: 20px;
+
+    color: #777;
+}
+
+
+.mensaje-cuentas p {
+    flex: 1;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    letter-spacing: 2px;
+
+    color: #aaa;
+}
+
+
+/* =====================================================
+   WHATSAPP
+===================================================== */
+
+.whatsapp-flotante {
+    position: fixed;
+
+    right: 20px;
+    bottom: 22px;
+
+    width: 58px;
+    height: 58px;
+
+    z-index: 9999;
+
+    cursor: grab;
+
+    touch-action: none;
+}
+
+
+.whatsapp-flotante:active {
+    cursor: grabbing;
+}
+
+
+.whatsapp-flotante a {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #fff;
+
+    background: #25D366;
+
+    border: 3px solid #fff;
+
+    box-shadow:
+        0 0 12px rgba(37,211,102,0.65),
+        0 0 25px rgba(37,211,102,0.2);
+
+    text-decoration: none;
+}
+
+
+.whatsapp-flotante svg {
+    width: 34px;
+    height: 34px;
+}
+
+
+/* =====================================================
+   SENSI IOS
+   DOS PRODUCTOS EN UN SOLO BLOQUE
+===================================================== */
+
+.productos-sensi {
+    position: relative;
+
+    z-index: 4;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1px 1fr;
+
+    align-items: stretch;
+
+    width: 100%;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.015)
+        );
+
+    border: 1px solid rgba(255,255,255,0.7);
+
+    overflow: hidden;
+
+    clip-path: polygon(
+        10px 0,
+        calc(100% - 10px) 0,
+        100% 10px,
+        100% calc(100% - 10px),
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 calc(100% - 10px),
+        0 10px
+    );
+}
+
+
+.producto-sensi {
+    min-width: 0;
+
+    padding: 18px 12px 16px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+
+.producto-icono {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 10px;
+
+    border: 1px solid rgba(255,255,255,0.5);
+
+    font-size: 19px;
+}
+
+
+.producto-sensi h2 {
+    font-family: Impact, "Arial Black", sans-serif;
+
+    font-size: 17px;
+
+    font-style: italic;
+
+    letter-spacing: 1px;
+
+    line-height: 1.1;
+
+    color: #fff;
+}
+
+
+.producto-sensi p {
+    margin-top: 6px;
+
+    font-size: 7px;
+
+    letter-spacing: 1px;
+
+    line-height: 1.5;
+
+    color: #999;
+}
+
+
+.producto-precio {
+    margin-top: 12px;
+
+    font-size: 21px;
+
+    font-weight: 900;
+
+    color: #fff;
+}
+
+
+.producto-sensi .boton-comprar {
+    width: 100%;
+
+    margin: 12px 0 0;
+
+    padding: 9px 3px;
+
+    font-size: 8px;
+}
+
+
+/* DIVISIÓN CENTRAL */
+
+.division-sensi {
+    width: 1px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent,
+            rgba(255,255,255,0.7) 15%,
+            rgba(255,255,255,0.7) 85%,
+            transparent
+        );
+}
+
+
+/* =====================================================
+   VIDEO SENSI
+===================================================== */
+
+.video-seccion {
+    position: relative;
+
+    z-index: 4;
+
+    margin-top: 25px;
+}
+
+
+.titulo-video {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 12px;
+}
+
+
+.titulo-video span {
+    height: 1px;
+
+    flex: 1;
+
+    background: rgba(255,255,255,0.35);
+}
+
+
+.titulo-video h2 {
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: #fff;
+
+    white-space: nowrap;
+}
+
+
+.video-contenedor {
+    width: 100%;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,0.65);
+
+    background: #050505;
+
+    clip-path: polygon(
+        10px 0,
+        calc(100% - 10px) 0,
+        100% 10px,
+        100% calc(100% - 10px),
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 calc(100% - 10px),
+        0 10px
+    );
+}
+
+
+.video-placeholder {
+    aspect-ratio: 16 / 9;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    color: #777;
+}
+
+
+.video-placeholder .play {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.6);
+
+    border-radius: 50%;
+
+    color: #fff;
+
+    font-size: 18px;
+
+    padding-left: 3px;
+}
+
+
+.video-placeholder p {
+    font-size: 8px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =====================================================
+   CELULARES PEQUEÑOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .pagina {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+
+    .hero-imagen {
+        height: 265px;
+    }
+
+
+    .hero-imagen::before {
+        width: 200px;
+        height: 200px;
+    }
+
+
+    .hero-imagen::after {
+        width: 225px;
+        height: 225px;
+    }
+
+
+    .marca h1 {
+        font-size: 42px;
+    }
+
+
+    .marca p {
+        font-size: 8px;
+
+        letter-spacing: 3px;
+    }
+
+
+    .titulo-categorias h2 {
+        font-size: 14px;
+
+        letter-spacing: 2.5px;
+    }
+
+
+    .categoria {
+        min-height: 91px;
+    }
+
+
+    .icono {
+        width: 91px;
+        min-width: 91px;
+
+        height: 74px;
+
+        margin-left: 7px;
+    }
+
+
+    .icono svg {
+        width: 43px;
+        height: 43px;
+    }
+
+
+    .texto-categoria {
+        padding-left: 11px;
+    }
+
+
+    .texto-categoria h3 {
+        font-size: 19px;
+    }
+
+
+    .texto-categoria p {
+        font-size: 7px;
+
+        letter-spacing: 1px;
+    }
+
+
+    .flecha {
+        width: 32px;
+        min-width: 32px;
+
+        margin-right: 4px;
+
+        font-size: 43px;
+    }
+
+
+    /* CUENTAS */
+
+    .galeria-cuentas {
+        gap: 10px;
+    }
+
+
+    .info-cuenta h2 {
+        font-size: 15px;
+    }
+
+
+    .info-cuenta strong {
+        font-size: 16px;
+    }
+
+
+    /* WHATSAPP */
+
+    .whatsapp-flotante {
+        width: 54px;
+        height: 54px;
+
+        right: 16px;
+        bottom: 18px;
+    }
+
+
+    .whatsapp-flotante a {
+        width: 54px;
+        height: 54px;
+    }
+
+
+    .whatsapp-flotante svg {
+        width: 31px;
+        height: 31px;
+    }
+
+
+    /* SENSI */
+
+    .producto-sensi {
+        padding: 16px 8px 14px;
+    }
+
+
+    .producto-icono {
+        width: 38px;
+        height: 38px;
+
+        font-size: 17px;
+    }
+
+
+    .producto-sensi h2 {
+        font-size: 14px;
+    }
+
+
+    .producto-precio {
+        font-size: 18px;
+    }
+
+
+    .producto-sensi .boton-comprar {
+        font-size: 7px;
+
+        padding: 8px 2px;
+    }
+
+}
+
+
+/* =====================================================
+   CELULARES MUY PEQUEÑOS
+===================================================== */
+
+@media (max-width: 340px) {
+
+    .pagina {
+        padding-left: 9px;
+        padding-right: 9px;
+    }
+
+
+    .hero-imagen {
+        height: 245px;
+    }
+
+
+    .marca h1 {
+        font-size: 38px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .marca p {
+        font-size: 7px;
+
+        letter-spacing: 2.5px;
+    }
+
+
+    .categoria {
+        min-height: 86px;
+    }
+
+
+    .icono {
+        width: 80px;
+        min-width: 80px;
+
+        height: 68px;
+    }
+
+
+    .icono svg {
+        width: 39px;
+        height: 39px;
+    }
+
+
+    .texto-categoria {
+        padding-left: 8px;
+    }
+
+
+    .texto-categoria h3 {
+        font-size: 17px;
+    }
+
+
+    .texto-categoria p {
+        font-size: 6px;
+    }
+
+
+    .flecha {
+        font-size: 38px;
+
+        width: 28px;
+        min-width: 28px;
+    }
+
+
+    /* SENSI */
+
+    .producto-sensi {
+        padding: 13px 6px 12px;
+    }
+
+
+    .producto-sensi h2 {
+        font-size: 12px;
+    }
+
+
+    .producto-sensi p {
+        font-size: 6px;
+    }
+
+
+    .producto-precio {
+        font-size: 16px;
+    }
+
+
+    .producto-sensi .boton-comprar {
+        font-size: 6px;
+
+        letter-spacing: 1px;
+    }
+
+}
+/* =====================================================
+   PANEL IOS
+===================================================== */
+
+.productos-panel {
+
+    position: relative;
+
+    z-index: 4;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+
+}
+
+
+/* =====================================================
+   PRODUCTO PANEL
+===================================================== */
+
+.producto-panel {
+
+    position: relative;
+
+    min-height: 96px;
+
+    padding: 14px;
+
+    display: grid;
+
+    grid-template-columns: 52px 1fr auto;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.015)
+        );
+
+    border: 1px solid rgba(255,255,255,0.65);
+
+    clip-path: polygon(
+        10px 0,
+        calc(100% - 10px) 0,
+        100% 10px,
+        100% calc(100% - 10px),
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 calc(100% - 10px),
+        0 10px
+    );
+
+    box-shadow:
+        0 0 8px rgba(255,255,255,0.035);
+
+}
+
+
+/* BORDE INTERIOR */
+
+.producto-panel::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 5px;
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    pointer-events: none;
+
+}
+
+
+/* BRILLO SUPERIOR */
+
+.producto-panel::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 18px;
+
+    right: 18px;
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            rgba(255,255,255,0.9),
+            transparent
+        );
+
+    box-shadow:
+        0 0 8px rgba(255,255,255,0.25);
+
+}
+
+
+/* =====================================================
+   ICONO
+===================================================== */
+
+.panel-icono {
+
+    width: 48px;
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 25px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.01)
+        );
+
+    border: 1px solid rgba(255,255,255,0.55);
+
+    clip-path: polygon(
+        8px 0,
+        calc(100% - 8px) 0,
+        100% 8px,
+        100% calc(100% - 8px),
+        calc(100% - 8px) 100%,
+        8px 100%,
+        0 calc(100% - 8px),
+        0 8px
+    );
+
+}
+
+
+/* =====================================================
+   INFORMACIÓN
+===================================================== */
+
+.panel-info {
+
+    min-width: 0;
+
+}
+
+
+.panel-info h2 {
+
+    font-family:
+        Impact,
+        "Arial Black",
+        sans-serif;
+
+    font-size: 18px;
+
+    font-style: italic;
+
+    letter-spacing: 1px;
+
+    line-height: 1.05;
+
+    color: #fff;
+
+}
+
+
+.panel-info p {
+
+    margin-top: 6px;
+
+    font-size: 7px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.2px;
+
+    line-height: 1.2;
+
+    color: #aaa;
+
+}
+
+
+/* =====================================================
+   PRECIO
+===================================================== */
+
+.panel-precio {
+
+    font-size: 18px;
+
+    font-weight: 900;
+
+    color: #fff;
+
+    white-space: nowrap;
+
+    text-shadow:
+        0 0 7px rgba(255,255,255,0.15);
+
+}
+
+
+/* =====================================================
+   VIDEO PANEL
+===================================================== */
+
+.panel-video {
+
+    margin-top: 28px;
+
+}
+
+
+/* =====================================================
+   MENSAJE FINAL PANEL
+===================================================== */
+
+.mensaje-panel {
+
+    position: relative;
+
+    z-index: 5;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 24px 5px 10px;
+
+    text-align: center;
+
+}
+
+
+.mensaje-panel span {
+
+    font-size: 18px;
+
+    color: #777;
+
+}
+
+
+.mensaje-panel p {
+
+    flex: 1;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+
+}
+
+
+/* =====================================================
+   CELULARES PEQUEÑOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .producto-panel {
+
+        min-height: 88px;
+
+        padding: 11px;
+
+        grid-template-columns: 45px 1fr auto;
+
+        gap: 9px;
+
+    }
+
+
+    .panel-icono {
+
+        width: 42px;
+
+        height: 52px;
+
+        font-size: 22px;
+
+    }
+
+
+    .panel-info h2 {
+
+        font-size: 15px;
+
+    }
+
+
+    .panel-info p {
+
+        font-size: 6px;
+
+        letter-spacing: 0.9px;
+
+    }
+
+
+    .panel-precio {
+
+        font-size: 16px;
+
+    }
+
+
+    .mensaje-panel p {
+
+        font-size: 9px;
+
+    }
+
+}
+/* =====================================================
+   DIAMANTES
+===================================================== */
+
+.diamantes-promocion {
+
+    position: relative;
+
+    z-index: 4;
+
+    width: 100%;
+
+    margin-top: 5px;
+
+}
+
+
+/* =====================================================
+   CONTENEDOR DE LA IMAGEN
+===================================================== */
+
+.diamantes-imagen {
+
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    background: #050505;
+
+    border: 1px solid rgba(255,255,255,0.7);
+
+    clip-path: polygon(
+        12px 0,
+        calc(100% - 12px) 0,
+        100% 12px,
+        100% calc(100% - 12px),
+        calc(100% - 12px) 100%,
+        12px 100%,
+        0 calc(100% - 12px),
+        0 12px
+    );
+
+    box-shadow:
+        0 0 12px rgba(255,255,255,0.05);
+
+}
+
+
+/* BORDE INTERIOR */
+
+.diamantes-imagen::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 5px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    pointer-events: none;
+
+    z-index: 2;
+
+}
+
+
+/* BRILLO SUPERIOR */
+
+.diamantes-imagen::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 20px;
+
+    right: 20px;
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            rgba(255,255,255,0.9),
+            transparent
+        );
+
+    box-shadow:
+        0 0 8px rgba(255,255,255,0.25);
+
+    z-index: 3;
+
+}
+
+
+/* =====================================================
+   IMAGEN
+===================================================== */
+
+.diamantes-imagen img {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+}
+
+
+/* =====================================================
+   MENSAJE
+===================================================== */
+
+.mensaje-diamantes {
+
+    position: relative;
+
+    z-index: 5;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 25px 5px 10px;
+
+    text-align: center;
+
+}
+
+
+.mensaje-diamantes span {
+
+    font-size: 19px;
+
+    color: #777;
+
+}
+
+
+.mensaje-diamantes p {
+
+    flex: 1;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    letter-spacing: 1.7px;
+
+    color: #777;
+
+}
+
+
+/* =====================================================
+   CELULARES PEQUEÑOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .diamantes-imagen {
+
+        margin-top: 0;
+
+    }
+
+
+    .mensaje-diamantes {
+
+        margin-top: 20px;
+
+    }
+
+
+    .mensaje-diamantes p {
+
+        font-size: 9px;
+
+        letter-spacing: 1.3px;
+
+    }
+
+}
+/* =====================================================
+   EDITS DE VIDEOS
+===================================================== */
+
+.galeria-edits {
+
+    position: relative;
+
+    z-index: 4;
+
+    display: grid;
+
+    /* LAS 4 IMÁGENES EN UNA SOLA FILA */
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 8px;
+
+    width: 100%;
+
+}
+
+
+/* =====================================================
+   TARJETA DE EDIT
+===================================================== */
+
+.tarjeta-edit {
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: #050505;
+
+    border: 1px solid rgba(255,255,255,0.65);
+
+    clip-path: polygon(
+        7px 0,
+        calc(100% - 7px) 0,
+        100% 7px,
+        100% calc(100% - 7px),
+        calc(100% - 7px) 100%,
+        7px 100%,
+        0 calc(100% - 7px),
+        0 7px
+    );
+
+}
+
+
+/* BORDE INTERIOR */
+
+.tarjeta-edit::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 3px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    z-index: 2;
+
+    pointer-events: none;
+
+}
+
+
+/* =====================================================
+   IMAGEN DEL EDIT
+===================================================== */
+
+.imagen-edit {
+
+    width: 100%;
+
+    aspect-ratio: 9 / 16;
+
+    overflow: hidden;
+
+}
+
+
+.imagen-edit img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+}
+
+
+/* =====================================================
+   VIDEOS DE TIKTOK
+===================================================== */
+
+.videos-tiktok {
+
+    position: relative;
+
+    z-index: 4;
+
+    margin-top: 18px;
+
+}
+
+
+/* =====================================================
+   BOTÓN TIKTOK
+===================================================== */
+
+.boton-tiktok {
+
+    position: relative;
+
+    min-height: 58px;
+
+    margin-bottom: 10px;
+
+    padding: 8px 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.015)
+        );
+
+    border: 1px solid rgba(255,255,255,0.65);
+
+    clip-path: polygon(
+        8px 0,
+        calc(100% - 8px) 0,
+        100% 8px,
+        100% calc(100% - 8px),
+        calc(100% - 8px) 100%,
+        8px 100%,
+        0 calc(100% - 8px),
+        0 8px
+    );
+
+}
+
+
+/* =====================================================
+   ICONO TIKTOK
+===================================================== */
+
+.tiktok-icon {
+
+    width: 36px;
+
+    height: 36px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.55);
+
+    font-size: 20px;
+
+}
+
+
+/* =====================================================
+   TEXTO TIKTOK
+===================================================== */
+
+.tiktok-texto {
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+.tiktok-texto strong {
+
+    font-size: 10px;
+
+    letter-spacing: 1.2px;
+
+}
+
+
+.tiktok-texto small {
+
+    font-size: 6px;
+
+    letter-spacing: 1.2px;
+
+    color: #999;
+
+}
+
+
+/* =====================================================
+   FLECHA
+===================================================== */
+
+.tiktok-flecha {
+
+    font-size: 32px;
+
+    font-weight: 200;
+
+    line-height: 1;
+
+}
+
+
+/* EFECTO AL TOCAR */
+
+.boton-tiktok:active {
+
+    transform: scale(0.975);
+
+    background:
+        rgba(255,255,255,0.12);
+
+}
+
+
+/* =====================================================
+   MENSAJE FINAL
+===================================================== */
+
+.mensaje-edits {
+
+    position: relative;
+
+    z-index: 5;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 25px 5px 10px;
+
+    text-align: center;
+
+}
+
+
+.mensaje-edits span {
+
+    font-size: 18px;
+
+    color: #777;
+
+}
+
+
+.mensaje-edits p {
+
+    flex: 1;
+
+    font-size: 10px;
+
+    line-height: 1.7;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+
+}
+/* =====================================================
+   EDITS DE PORTADAS
+===================================================== */
+
+.galeria-portadas {
+
+    position: relative;
+
+    z-index: 4;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    width: 100%;
+
+}
+
+
+/* =====================================================
+   TARJETA
+===================================================== */
+
+.tarjeta-portada {
+
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.015)
+        );
+
+    border: 1px solid rgba(255,255,255,0.65);
+
+    clip-path: polygon(
+        10px 0,
+        calc(100% - 10px) 0,
+        100% 10px,
+        100% calc(100% - 10px),
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 calc(100% - 10px),
+        0 10px
+    );
+
+}
+
+
+/* BORDE INTERIOR */
+
+.tarjeta-portada::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 5px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    pointer-events: none;
+
+    z-index: 3;
+
+}
+
+
+/* =====================================================
+   IMAGEN
+===================================================== */
+
+.imagen-portada {
+
+    width: 100%;
+
+    height: 260px;
+
+    overflow: hidden;
+
+    background: #050505;
+
+}
+
+
+.imagen-portada img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+}
+
+
+/* =====================================================
+   INFORMACIÓN
+===================================================== */
+
+.info-portada {
+
+    text-align: center;
+
+    padding: 12px 8px 5px;
+
+}
+
+
+.info-portada h2 {
+
+    font-family:
+        Impact,
+        "Arial Black",
+        sans-serif;
+
+    font-size: 18px;
+
+    font-style: italic;
+
+    letter-spacing: 2px;
+
+    color: #fff;
+
+}
+
+
+.info-portada p {
+
+    margin-top: 5px;
+
+    font-size: 7px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    color: #999;
+
+}
+
+
+/* =====================================================
+   BOTÓN
+===================================================== */
+
+.boton-portada {
+
+    width: calc(100% - 20px);
+
+    min-height: 50px;
+
+    margin: 7px 10px 11px;
+
+    padding: 8px 11px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.08),
+            rgba(255,255,255,0.02)
+        );
+
+    border: 1px solid rgba(255,255,255,0.6);
+
+    clip-path: polygon(
+        7px 0,
+        calc(100% - 7px) 0,
+        100% 7px,
+        100% calc(100% - 7px),
+        calc(100% - 7px) 100%,
+        7px 100%,
+        0 calc(100% - 7px),
+        0 7px
+    );
+
+}
+
+
+.boton-portada span {
+
+    font-size: 11px;
+
+    color: #aaa;
+
+}
+
+
+.boton-portada strong {
+
+    flex: 1;
+
+    font-size: 9px;
+
+    letter-spacing: 1.2px;
+
+    text-align: left;
+
+}
+
+
+.boton-portada b {
+
+    font-size: 28px;
+
+    font-weight: 200;
+
+    line-height: 1;
+
+}
+
+
+/* EFECTO */
+
+.boton-portada:active {
+
+    transform: scale(0.975);
+
+    background:
+        rgba(255,255,255,0.13);
+
+}
+
+
+/* =====================================================
+   MENSAJE FINAL
+===================================================== */
+
+.mensaje-portadas {
+
+    position: relative;
+
+    z-index: 5;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 25px 5px 10px;
+
+    text-align: center;
+
+}
+
+
+.mensaje-portadas span {
+
+    font-size: 18px;
+
+    color: #777;
+
+}
+
+
+.mensaje-portadas p {
+
+    flex: 1;
+
+    font-size: 10px;
+
+    line-height: 1.7;
+
+    letter-spacing: 1.5px;
+
+    color: #777;
+
+}
+
+
+/* =====================================================
+   CELULARES PEQUEÑOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .galeria-portadas {
+
+        gap: 15px;
+
+    }
+
+
+    .imagen-portada {
+
+        height: 220px;
+
+    }
+
+
+    .info-portada {
+
+        padding-top: 10px;
+
+    }
+
+
+    .info-portada h2 {
+
+        font-size: 16px;
+
+    }
+
+
+    .info-portada p {
+
+        font-size: 6px;
+
+    }
+
+
+    .boton-portada {
+
+        min-height: 47px;
+
+        width: calc(100% - 16px);
+
+        margin: 6px 8px 9px;
+
+        padding: 7px 9px;
+
+    }
+
+
+    .boton-portada strong {
+
+        font-size: 8px;
+
+    }
+
+
+    .boton-portada b {
+
+        font-size: 25px;
+
+    }
+
+
+    .mensaje-portadas p {
+
+        font-size: 9px;
+
+    }
+
+}
