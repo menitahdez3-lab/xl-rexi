@@ -83,6 +83,7 @@
                 <img
                     src="img/cuentas/cuenta1.jpeg"
                     alt="Cuenta 01"
+                    class="imagen-ampliable"
                 >
 
             </div>
@@ -123,6 +124,7 @@
                 <img
                     src="img/cuentas/cuenta2.jpg"
                     alt="Cuenta 02"
+                    class="imagen-ampliable"
                 >
 
             </div>
@@ -163,6 +165,7 @@
                 <img
                     src="img/cuentas/cuenta3.jpg"
                     alt="Cuenta 03"
+                    class="imagen-ampliable"
                 >
 
             </div>
@@ -203,6 +206,7 @@
                 <img
                     src="img/cuentas/cuenta4.jpg"
                     alt="Cuenta 04"
+                    class="imagen-ampliable"
                 >
 
             </div>
@@ -290,6 +294,43 @@
 
 <script src="js/whatsapp.js"></script>
 
-</body>
+<script src="js/whatsapp.js"></script>
 
+<script>
+document.querySelectorAll(".imagen-ampliable").forEach(function(imagen) {
+
+    imagen.addEventListener("click", function() {
+
+        const visor = document.createElement("div");
+        visor.className = "visor-imagen";
+
+        const imagenGrande = document.createElement("img");
+        imagenGrande.src = this.src;
+        imagenGrande.alt = this.alt;
+
+        const cerrar = document.createElement("button");
+        cerrar.className = "cerrar-visor";
+        cerrar.innerHTML = "×";
+
+        visor.appendChild(cerrar);
+        visor.appendChild(imagenGrande);
+
+        document.body.appendChild(visor);
+
+        cerrar.addEventListener("click", function() {
+            visor.remove();
+        });
+
+        visor.addEventListener("click", function(e) {
+            if (e.target === visor) {
+                visor.remove();
+            }
+        });
+
+    });
+
+});
+</script>
+
+</body>
 </html>
